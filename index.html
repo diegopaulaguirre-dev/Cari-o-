@@ -1,1 +1,132 @@
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestra Historia ❤️</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background: #120b13;
+            color: white;
+            text-align: center;
+        }
+
+        .portada {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 20px;
+            background:
+                radial-gradient(circle at top, #71304f, transparent 55%),
+                linear-gradient(140deg, #160d19, #351326, #100a13);
+        }
+
+        .corazon {
+            font-size: 55px;
+            color: #ff80b5;
+            animation: latido 1.5s infinite;
+        }
+
+        h1 {
+            font-size: clamp(42px, 8vw, 75px);
+            color: #ff9ac7;
+            margin: 20px 0 10px;
+            text-shadow: 0 0 20px #ff4f9a;
+        }
+
+        .subtitulo {
+            font-size: 20px;
+            color: #f8c5dc;
+            margin-bottom: 35px;
+            font-style: italic;
+        }
+
+        .mensaje {
+            max-width: 600px;
+            line-height: 1.8;
+            font-size: 18px;
+            color: #f6e8ef;
+            margin-bottom: 35px;
+        }
+
+        button {
+            padding: 16px 32px;
+            border: 1px solid #ff9ac7;
+            border-radius: 30px;
+            background: #e84d91;
+            color: white;
+            font-size: 17px;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 0 20px #e84d9160;
+        }
+
+        button:hover {
+            transform: scale(1.08);
+            background: #ff72ad;
+        }
+
+        .firma {
+            margin-top: 55px;
+            color: #dba9c0;
+            font-size: 15px;
+        }
+
+        @keyframes latido {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="portada">
+        <div class="corazon">♡</div>
+
+        <h1>Nuestra Historia</h1>
+
+        <p class="subtitulo">
+            Un cuento que apenas comienza...
+        </p>
+
+        <p class="mensaje">
+            Hay encuentros que parecen pequeños,
+            pero terminan convirtiéndose en recuerdos
+            que guardamos para siempre.
+
+            Esta es nuestra historia, Abigail.
+            Una historia que comenzó con una computadora,
+            una pregunta y dos personas que poco a poco
+            empezaron a conocerse.
+        </p>
+
+        <button onclick="comenzar()">
+            Descubrir nuestra historia ♡
+        </button>
+
+        <p class="firma">
+            Hecho con cariño para ti, Abigail ❤️
+        </p>
+    </section>
+
+    <script>
+        function comenzar() {
+            alert("Entonces... volvamos al primer día. ❤️");
+        }
+    </script>
+
+</body>
+</html>
+
