@@ -2,209 +2,293 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nuestra Historia ❤️</title>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Georgia, serif;
-            background: #120b13;
-            color: white;
-            text-align: center;
-        }
-
-        .portada {
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            padding: 30px 20px;
-            background:
-                radial-gradient(circle at top, #71304f, transparent 55%),
-                linear-gradient(140deg, #160d19, #351326, #100a13);
-        }
-
-        .corazon {
-            font-size: 55px;
-            color: #ff80b5;
-            animation: latido 1.5s infinite;
-        }
-
-        h1 {
-            font-size: clamp(42px, 8vw, 75px);
-            color: #ff9ac7;
-            margin: 20px 0 10px;
-            text-shadow: 0 0 20px #ff4f9a;
-        }
-
-        .subtitulo {
-            font-size: 20px;
-            color: #f8c5dc;
-            margin-bottom: 35px;
-            font-style: italic;
-        }
-
-        .mensaje {
-            max-width: 600px;
-            line-height: 1.8;
-            font-size: 18px;
-            color: #f6e8ef;
-            margin-bottom: 35px;
-        }
-
-        button {
-            padding: 16px 32px;
-            border: 1px solid #ff9ac7;
-            border-radius: 30px;
-            background: #e84d91;
-            color: white;
-            font-size: 17px;
-            cursor: pointer;
-            transition: 0.3s;
-            box-shadow: 0 0 20px #e84d9160;
-        }
-
-        button:hover {
-            transform: scale(1.08);
-            background: #ff72ad;
-        }
-
-        .firma {
-            margin-top: 55px;
-            color: #dba9c0;
-            font-size: 15px;
-        }
-
-        @keyframes latido {
-            0%, 100% { transform: scale(1); }
-            50% { transform: scale(1.2); }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Un lugar para ti, Abigail  ❤️</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <section class="portada">
-        <div class="corazon">♡</div>
+  <div id="floating-hearts"></div>
 
-        <h1>Nuestra Historia</h1>
+  <header class="topbar">
+    <span>PARA ABIGAIL ♡</span>
+    <span id="progress">0 / 7 actividades</span>
+  </header>
 
-        <p class="subtitulo">
-            Un cuento que apenas comienza...
-        </p>
+  <main class="container">
 
-        <p class="mensaje">
-            Hay encuentros que parecen pequeños,
-            pero terminan convirtiéndose en recuerdos
-            que guardamos para siempre.
-
-            Esta es nuestra historia, Abigail.
-            Una historia que comenzó con una computadora,
-            una pregunta y dos personas que poco a poco
-            empezaron a conocerse.
-        </p>
-
-        <button onclick="comenzar()">
-            Descubrir nuestra historia ♡
-        </button>
-
-        <p class="firma">
-            Hecho con cariño para ti, Abigail ❤️
-        </p>
+    <!-- BIENVENIDA -->
+    <section id="welcome" class="screen active">
+      <div class="rose">🥀</div>
+      <p class="subtitle">UNA PEQUEÑA SORPRESA PARA TI</p>
+      <h1>Un lugar para ti</h1>
+      <h2 class="name">Abigail  ❤️</h2>
+      <p class="description">
+        Preparé un pequeño recorrido con palabras,
+        recuerdos y detalles que nacen de mi corazón.
+      </p>
+      <button onclick="startPage()">Descubrir mi sorpresa ♡</button>
+      <p class="small-note">Hecho con cariño, especialmente para ti.</p>
     </section>
 
-<section id="capitulo1" style="display:none; min-height:100vh; padding:50px 20px; background:#24101f;">
-    <div style="max-width:750px; margin:auto;">
-        <p style="color:#ff9ac7; font-size:18px;">CAPÍTULO 01</p>
+    <!-- ACTIVIDAD 1 -->
+    <section id="activity1" class="screen">
+      <p class="subtitle">ACTIVIDAD 01</p>
+      <h1>Un sobre para ti 💌</h1>
+      <p class="description">Hay algunas palabras que quisiera compartir contigo.</p>
 
-        <h1 style="font-size:42px; color:#ff9ac7; margin:20px 0;">
-            El día en que todo comenzó
-        </h1>
+      <div class="envelope" onclick="openLetter()">
+        <span>💌</span>
+        <p>Presiona para abrir</p>
+      </div>
 
-        <p style="font-size:19px; line-height:1.9; color:#f8e6ef;">
-            Todo comenzó en un curso de habilidades digitales.
-            Era el primer día y aquel chico se sentó solo frente a una computadora,
-            sin imaginar que alguien especial estaba a punto de llegar.
-            <br><br>
-            Unos minutos después, una chica se sentó a su lado.
-            Era Abigail.
-            <br><br>
-            Cuando llegó el momento de presentarse, él decidió preguntarle
-            si tenía nervios. Ella respondió que sí, y entonces él le compartió
-            un pequeño truco que conocía.
-            <br><br>
-            Tal vez parecía una conversación sencilla, pero sin saberlo,
-            acababan de comenzar una historia muy bonita.
+      <article id="letterText" class="letter-text">
+        <h2>Mi niña bonita:</h2>
+        <p>
+          Quiero comenzar reconociendo mis errores.
+          Sé que hubo momentos en los que pude actuar
+          de una mejor manera y lamento haberte hecho
+          sentir mal.
+
+          No quiero pedirte que olvides lo sucedido
+          ni que mis palabras solucionen todo.
+          Quiero aprender de lo que pasó y demostrar
+          con mis acciones que puedo hacer las cosas
+          de una manera diferente.
+
+          Gracias por los momentos bonitos que
+          compartimos, por las risas y por cada
+          recuerdo que guardo con cariño.
+
+          Me importas muchísimo y deseo que estés
+          bien, independientemente del tiempo que
+          necesites.
+
+          Con mucho cariño,
+          Paul ❤️
         </p>
+        <button onclick="finishActivity(1)">Continuar ♡</button>
+      </article>
+    </section>
 
-        <p style="font-size:22px; color:#ff9ac7; margin:35px 0;">
-            «¿Quién iba a imaginar que una simple pregunta sería el comienzo de algo tan especial?» ♡
-        </p>
+    <!-- ACTIVIDAD 2 -->
+    <section id="activity2" class="screen">
+      <p class="subtitle">ACTIVIDAD 02</p>
+      <h1>Un poquito de nosotros</h1>
+      <p class="description">Veamos cuánto recuerdas de nuestra historia.</p>
 
-        <button onclick="mostrarCapitulo2()">Continuar nuestra historia ♡</button>
+      <div class="quiz-card">
+        <h2>¿En qué mes nos conocimos?</h2>
+        <div class="answers">
+          <button class="answer" onclick="answerQuiz(this, false)">Abril</button>
+          <button class="answer" onclick="answerQuiz(this, true)">Junio ❤️</button>
+          <button class="answer" onclick="answerQuiz(this, false)">Agosto</button>
+        </div>
+        <p id="quizResult"></p>
+      </div>
+
+      <button id="quizContinue" class="hidden"
+        onclick="finishActivity(2)">Continuar ♡</button>
+    </section>
+
+    <!-- ACTIVIDAD 3 -->
+    <section id="activity3" class="screen">
+      <p class="subtitle">ACTIVIDAD 03</p>
+      <h1>Pequeñas razones ❤️</h1>
+      <p class="description">
+        Cada corazón guarda una cosita que me encanta de ti.
+      </p>
+
+      <div class="reasons">
+        <button onclick="revealReason(0)">❤️</button>
+        <button onclick="revealReason(1)">❤️</button>
+        <button onclick="revealReason(2)">❤️</button>
+        <button onclick="revealReason(3)">❤️</button>
+        <button onclick="revealReason(4)">❤️</button>
+      </div>
+
+      <p id="reasonText" class="reason-text">
+        Toca un corazón para descubrir una razón.
+      </p>
+
+      <button onclick="finishActivity(3)">Continuar ♡</button>
+    </section>
+
+    <!-- ACTIVIDAD 4 -->
+    <section id="activity4" class="screen">
+      <p class="subtitle">ACTIVIDAD 04</p>
+      <h1>Un corazón por completar</h1>
+      <p class="description">
+        Encuentra las tres piezas para descubrir el mensaje.
+      </p>
+
+      <div class="puzzle">
+        <button onclick="findPiece(this)">❤️</button>
+        <button onclick="findPiece(this)">♡</button>
+        <button onclick="findPiece(this)">❤️</button>
+      </div>
+
+      <p id="puzzleResult">Piezas encontradas: 0 / 3</p>
+      <p id="puzzleMessage" class="reason-text"></p>
+
+      <button id="puzzleContinue" class="hidden"
+        onclick="finishActivity(4)">Continuar ♡</button>
+    </section>
+
+    <!-- ACTIVIDAD 5 -->
+    <section id="activity5" class="screen">
+      <p class="subtitle">ACTIVIDAD 05</p>
+      <h1>Nuestra historia</h1>
+      <p class="description">Un recuerdo que siempre guardaré.</p>
+
+      <div class="timeline">
+        <div class="memory">
+          <span> JUNIO</span>
+          <h2>El comienzo ✨</h2>
+          <p>
+            Aquel primer dia que te vi fue el 
+            dia mas bonito y el dia que siempre 
+            voy a recordar porque ese dia conoci
+            al amor de mi vida a la niña de mis 
+            ojos.
+          </p>
+        </div>
+
+        <div class="memory">
+          <span>UN RECUERDO BONITO</span>
+          <h2>Las sonrisas ❤️</h2>
+          <p>
+            Las conversaciones, las risas y esos
+            pequeños momentos que hicieron que
+            empezaras a ocupar un lugar especial
+            en mi corazón.
+          </p>
+        </div>
+
+        <div class="memory">
+          <span>HOY</span>
+          <h2>Aprender y mejorar 🌹</h2>
+          <p>
+            También he aprendido que querer a alguien
+            significa escuchar, respetar y cuidar.
+            Hay cosas que todavía debo mejorar y que 
+            lo estoy intentando poco a poco, pero enserio 
+            quiero que seas tu Abigail 🤍
+          </p>
+        </div>
+      </div>
+
+      <button onclick="finishActivity(5)">Continuar ♡</button>
+    </section>
+
+    <!-- ACTIVIDAD 6 -->
+    <section id="activity6" class="screen">
+      <p class="subtitle">ACTIVIDAD 06</p>
+      <h1>Pequeños cupones 🎟️</h1>
+      <p class="description">
+        Detallitos para compartir cuando ambos quieran.
+      </p>
+
+      <div class="coupons">
+        <div class="coupon">
+          <h2>Un abrazo</h2>
+          <p>De esos que hacen sentir que todo está bien.</p>
+        </div>
+
+        <div class="coupon">
+          <h2>Una cita bonita</h2>
+          <p>Un momento para reír y disfrutar juntos.</p>
+        </div>
+
+        <div class="coupon">
+          <h2>Un detalle sorpresa</h2>
+          <p>Porque los pequeños detalles también importan.</p>
+        </div>
+
+        <div class="coupon">
+          <h2>Una tarde de risas</h2>
+          <p>Sin preocupaciones, solamente disfrutar.</p>
+        </div>
+      </div>
+
+      <button onclick="finishActivity(6)">Continuar ♡</button>
+    </section>
+
+    <!-- ACTIVIDAD 7 -->
+    <section id="activity7" class="screen">
+      <p class="subtitle">ÚLTIMA ACTIVIDAD</p>
+      <div class="rose">🌹</div>
+      <h1>Unas últimas palabras</h1>
+
+      <p class="description">
+        Abigail, gracias por llegar hasta aquí.
+
+        No espero que una página cambie lo sucedido
+        ni que tengas que darme una respuesta.
+
+        Quiero que sepas que valoro lo que hemos
+        compartido y que tengo mucho que aprender.
+
+        Si algo deseo demostrarte, es que las
+        palabras deben acompañarse de acciones
+        y eso voy hacer 
+        
+        Cuídate muchísimo, mi niña bonita.
+
+        Te amo amor🤍🥺
+
+        Con cariño,
+        Paul ❤️
+      </p>
+
+      <div class="final-heart">❤️</div>
+      <p class="small-note">Esta pequeña página fue hecha para ti.</p>
+    </section>
+
+  </main>
+
+  <footer>HECHO CON CARIÑO ♡</footer>
+
+  <script src="script.js"></script>
+  <div class="music-player">
+    <p>Una canción para ti ♡</p>
+
+    <button id="musicButton" onclick="toggleMusic()">
+        ♡ Reproducir nuestra canción ♡
+    </button>
+
+    <audio id="ourSong" preload="none">
+        <source src="Niña Bonita, Binomio De Oro De América, Video Letra - Sentir Vallenato.mp3
+" type="audio/mpeg">
+    </audio>
+
+    <p id="musicMessage">Porque hay canciones que dicen lo que siente el corazón.</p>
+</div>
+  <!-- SORPRESA PARA MELANIE -->
+<div class="love-surprise">
+    <h2>Una última cosita para ti... 🤍</h2>
+
+    <button id="letterButton" onclick="revealLetter()">
+        Tengo algo más que decirte... ♡
+    </button>
+
+    <div id="loveLetter" class="love-letter">
+        <p id="letterText"></p>
     </div>
-</section>
+</div>
+  <section class="heart-section">
+    <h2>Un poquito de amor para ti ❤️</h2>
+    <p>Presiona el corazón y mira cómo se llena poquito a poquito.</p>
 
-<section id="capitulo2" style="display:none; min-height:100vh; padding:50px 20px; background:#351326;">
-    <div style="max-width:750px; margin:auto;">
-        <p style="color:#ff9ac7; font-size:18px;">CAPÍTULO 02</p>
-
-        <h1 style="font-size:42px; color:#ff9ac7; margin:20px 0;">
-            Un reencuentro inesperado
-        </h1>
-
-        <p style="font-size:19px; line-height:1.9; color:#f8e6ef;">
-            El primer curso llegó a su final y, aunque aquel chico
-            había conocido a una persona increíble, había un pequeño
-            problema: no tenía su número.
-            <br><br>
-            Pensó que tal vez aquella coincidencia quedaría como un
-            bonito recuerdo. Pero la historia todavía tenía algo más
-            preparado.
-            <br><br>
-            Tiempo después, al llegar a otro curso, volvió a verla.
-            Y cuando reconoció a Abigail, su felicidad fue enorme.
-            Allí estaba nuevamente aquella niña tan hermosa que
-            había conocido tiempo atrás.
-            <br><br>
-            Esta vez pudieron hablar mucho más, intercambiaron sus
-            números y comenzaron a escribirse.
-            Poco a poco, Abigail fue ocupando un lugar muy especial
-            en su corazón.
-        </p>
-
-        <p style="font-size:22px; color:#ff9ac7; margin:35px 0;">
-            «A veces, las personas que queremos volver a ver aparecen
-            cuando menos lo esperamos». ♡
-        </p>
-
-        <button onclick="volverInicio()">Volver a la portada ♡</button>
+    <div class="heart-container" onclick="fillHeart()">
+        <div class="heart-empty">🤍</div>
+        <div class="heart-filled" id="heartFilled">❤️</div>
     </div>
+
+    <p id="heartProgress">0%</p>
+    <p id="heartMessage"></p>
+      
 </section>
-
-    <script>
-        function comenzar() {
-    document.querySelector(".portada").style.display = "none";
-    document.getElementById("capitulo1").style.display = "block";
-}
-    </script>
-function mostrarCapitulo2() {
-    document.getElementById("capitulo1").style.display = "none";
-    document.getElementById("capitulo2").style.display = "block";
-}
-
-function volverInicio() {
-    document.getElementById("capitulo2").style.display = "none";
-    document.querySelector(".portada").style.display = "flex";
-}
 </body>
 </html>
-
