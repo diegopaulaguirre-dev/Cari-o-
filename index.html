@@ -149,7 +149,44 @@
             «¿Quién iba a imaginar que una simple pregunta sería el comienzo de algo tan especial?» ♡
         </p>
 
-        <button onclick="location.reload()">Volver al inicio ♡</button>
+        <button onclick="mostrarCapitulo2()">Continuar nuestra historia ♡</button>
+    </div>
+</section>
+
+<section id="capitulo2" style="display:none; min-height:100vh; padding:50px 20px; background:#351326;">
+    <div style="max-width:750px; margin:auto;">
+        <p style="color:#ff9ac7; font-size:18px;">CAPÍTULO 02</p>
+
+        <h1 style="font-size:42px; color:#ff9ac7; margin:20px 0;">
+            Un reencuentro inesperado
+        </h1>
+
+        <p style="font-size:19px; line-height:1.9; color:#f8e6ef;">
+            El primer curso llegó a su final y, aunque aquel chico
+            había conocido a una persona increíble, había un pequeño
+            problema: no tenía su número.
+            <br><br>
+            Pensó que tal vez aquella coincidencia quedaría como un
+            bonito recuerdo. Pero la historia todavía tenía algo más
+            preparado.
+            <br><br>
+            Tiempo después, al llegar a otro curso, volvió a verla.
+            Y cuando reconoció a Abigail, su felicidad fue enorme.
+            Allí estaba nuevamente aquella niña tan hermosa que
+            había conocido tiempo atrás.
+            <br><br>
+            Esta vez pudieron hablar mucho más, intercambiaron sus
+            números y comenzaron a escribirse.
+            Poco a poco, Abigail fue ocupando un lugar muy especial
+            en su corazón.
+        </p>
+
+        <p style="font-size:22px; color:#ff9ac7; margin:35px 0;">
+            «A veces, las personas que queremos volver a ver aparecen
+            cuando menos lo esperamos». ♡
+        </p>
+
+        <button onclick="volverInicio()">Volver a la portada ♡</button>
     </div>
 </section>
 
@@ -159,7 +196,15 @@
     document.getElementById("capitulo1").style.display = "block";
 }
     </script>
+function mostrarCapitulo2() {
+    document.getElementById("capitulo1").style.display = "none";
+    document.getElementById("capitulo2").style.display = "block";
+}
 
+function volverInicio() {
+    document.getElementById("capitulo2").style.display = "none";
+    document.querySelector(".portada").style.display = "flex";
+}
 </body>
 </html>
 
