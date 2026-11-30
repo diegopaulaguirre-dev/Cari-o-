@@ -229,7 +229,7 @@ function toggleMusic() {
     if (song.paused) {
         song.play().then(() => {
             button.innerHTML = "♡ Pausar canción ♡";
-            message.textContent = "Esta canción es para ti, Abigail ❤️";
+            message.textContent = "Esta canción es para ti, Abigail mi vida  ❤️";
         }).catch(() => {
             message.textContent = "No se pudo reproducir. Revisa el archivo de música.";
         });
