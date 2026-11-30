@@ -229,7 +229,7 @@ function toggleMusic() {
     if (song.paused) {
         song.play().then(() => {
             button.innerHTML = "♡ Pausar canción ♡";
-            message.textContent = "Esta canción es para ti, Melanie ❤️";
+            message.textContent = "Esta canción es para ti, Abigail ❤️";
         }).catch(() => {
             message.textContent = "No se pudo reproducir. Revisa el archivo de música.";
         });
@@ -258,6 +258,6 @@ function fillHeart() {
 
     if (heartClicks === totalClicks) {
         document.getElementById("heartMessage").textContent =
-            "¡Mi corazón está completito gracias a ti! ❤️";
+            "¡Mi corazón está completito gracias a ti Abigail ! ❤️";
     }
 }
